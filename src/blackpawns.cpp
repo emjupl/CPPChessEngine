@@ -27,7 +27,7 @@ std::vector<Move> CalculateMovesForBlackPawns(uint64_t pawnsBitmap, Board& board
 
 // Obliczanie atakowanych pol przez biale pionki
 // Nie obejmuje jeszcze bicia w przelocie
-std::vector<Move> CalculateAttackedFieldsForBlackPawns(Board board){
+std::vector<Move> CalculateAttackedFieldsForBlackPawns(Board& board){
     std::vector<Move> attackedFields;
     uint64_t pawnsBitmap = board.blackPawns;
     while(pawnsBitmap){

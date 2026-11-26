@@ -3,7 +3,7 @@
 #include "types.h"
 
 
-std::vector<Move> CalculateMovesForKnights(uint64_t knightsBitmap, Board board){    
+std::vector<Move> CalculateMovesForKnights(uint64_t knightsBitmap, Board& board){    
     uint64_t friendlyFigures;
     if (knightsBitmap & board.whiteFigures){
         friendlyFigures = board.whiteFigures;

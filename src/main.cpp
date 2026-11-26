@@ -7,14 +7,16 @@
 #include "whitepawns.h"
 #include "knights.h"
 #include "blackpawns.h"
+#include "bishops.h"
+#include "rooks.h"
 
 int main(){
     Board board;
     DisplayChessboard(board);
 
-    std::cout << "All legal moves for black pawns:" << std::endl;
     
-    std::vector<Move> blackPawnsLegalMoves = CalculateMovesForBlackPawns(board.blackPawns, board);
-    DisplayMovesVector(blackPawnsLegalMoves);
+    std::vector<Move> rooksLegalMoves = CalculateMovesForRooks(board.customFigure, board);
+    DisplayMovesVector(rooksLegalMoves);
+
     return 0;
 }

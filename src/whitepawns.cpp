@@ -3,7 +3,7 @@
 #include "chessboard_operations.h"
 #include "vector_operations.h"
 
-std::vector<Move> CalculateMovesForWhitePawns(uint64_t pawnsBitmap, Board board){
+std::vector<Move> CalculateMovesForWhitePawns(uint64_t pawnsBitmap, Board& board){
     uint64_t row2 = 0xFF00;
     std::vector<Move> legalMoves;
     while (pawnsBitmap){
@@ -27,7 +27,7 @@ std::vector<Move> CalculateMovesForWhitePawns(uint64_t pawnsBitmap, Board board)
 
 // Obliczanie atakowanych pol przez biale pionki
 // Nie obejmuje jeszcze bicia w przelocie
-std::vector<Move> CalculateAttackedFieldsForWhitePawns(Board board){
+std::vector<Move> CalculateAttackedFieldsForWhitePawns(Board& board){
     std::vector<Move> attackedFields;
     uint64_t pawnsBitmap = board.whitePawns;
     while(pawnsBitmap){

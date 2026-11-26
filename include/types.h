@@ -15,7 +15,7 @@ struct Board {
     uint64_t whiteRooks = 0x1 | 0x80;
     uint64_t whiteKnights = 0x2 | 0x40 ;
 
-    uint64_t customFigure = 0x0000;
+    uint64_t customFigure = 0x10000;
 
     uint64_t whiteFigures = whitePawns | whiteBishops | whiteQueen | whiteKing | whiteRooks| whiteKnights;
 

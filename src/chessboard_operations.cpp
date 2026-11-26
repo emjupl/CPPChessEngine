@@ -48,6 +48,8 @@ void DisplayChessboard(Board board){
                 std::cout << "[n]";
             }else if(IsFieldOccupiedBy(board.blackQueen, fieldIndex)){
                 std::cout << "[q]";
+            }else if(IsFieldOccupiedBy(board.customFigure, fieldIndex)){
+                std::cout << "[X]";
             }else {
                 std::cout << "[ ]";
             }
