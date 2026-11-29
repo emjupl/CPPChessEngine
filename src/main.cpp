@@ -9,14 +9,17 @@
 #include "blackpawns.h"
 #include "bishops.h"
 #include "rooks.h"
+#include "queen.h"
 
 int main(){
     Board board;
     DisplayChessboard(board);
 
     
-    std::vector<Move> rooksLegalMoves = CalculateMovesForRooks(board.customFigure, board);
-    DisplayMovesVector(rooksLegalMoves);
+    std::vector<Move> legalMoves = CalculateMovesForQueen(board.customFigure, board);
+    DisplayMovesVector(legalMoves);
 
+
+    getchar();getchar();
     return 0;
 }
