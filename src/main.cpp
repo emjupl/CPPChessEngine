@@ -16,7 +16,7 @@ int main(){
     DisplayChessboard(board);
 
     
-    std::vector<Move> legalMoves = CalculateMovesForQueen(board.customFigure, board);
+    std::vector<Move> legalMoves = CalculateMovesForQueens(board.customFigure, board);
     DisplayMovesVector(legalMoves);
 
 
